@@ -32,6 +32,7 @@ High Level Emulation vs Low Level Emulation
 ### CPU Emulation: Cached Interpeters
 - Code Translation Techniques: [[archived] noxa.org/building-an-xbox-360-emulator-part-6-code-translation-techniques/](http://www.noxa.org/blog/2011/08/21/building-an-xbox-360-emulator-part-6-code-translation-techniques/)
 - Writing a Cached Interpreter: <https://emudev.org/2021/01/31/cached-interpreter.html>
+- How to write an x86 interpreter in raw WebAssembly Text: <https://berrry.wine/articles/x86-interpreter-in-webassembly-text.html>
 - Faster interpreters: <http://www.emulators.com/docs/nx25_nostradamus.htm>
 - Computed goto: https://eli.thegreenplace.net/2012/07/12/computed-goto-for-efficient-dispatch-tables
 
