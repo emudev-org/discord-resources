@@ -475,6 +475,7 @@ There are no "full" tutorials for other systems, so using references will be a b
 - Implementation of [illegal opcodes (instruction + addressing mode)](https://www.cpcwiki.eu/imgs/7/7d/NoMoreSecrets-NMOS6510UnintendedOpcodes-20212412.pdf) for the NMOS 6510
 
 ## 8080
+- [8080 CPU Tests](https://github.com/SingleStepTests/8080)
 - [8080 tutorial (among other things)](https://web.archive.org/web/20241010195903/http://www.emulator101.com/)
 - [Assembly programming manual](https://altairclone.com/downloads/manuals/8080%20Programmers%20Manual.pdf)
 - [Datasheet](https://altairclone.com/downloads/manuals/8080%20Data%20Sheet.pdf)
